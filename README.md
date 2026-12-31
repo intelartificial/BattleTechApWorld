@@ -1,5 +1,20 @@
 # [Archipelago](https://archipelago.gg) ![Discord Shield](https://discordapp.com/api/guilds/731205301247803413/widget.png?style=shield) | [Install](https://github.com/ArchipelagoMW/Archipelago/releases)
 
+## About this fork
+
+This is a fork of [Archipelago](https://github.com/ArchipelagoMW/Archipelago) that adds a world for BATTLETECH, in
+[`worlds/battletech`](worlds/battletech).
+
+### AI disclosure
+
+The BATTLETECH world was made with the help of generative AI (Claude, by Anthropic). The AI wrote the code, tests and
+documentation in `worlds/battletech`, based on the maintainer's design, game data and decisions.
+
+This only applies to the BATTLETECH world. The rest of this repository comes from the Archipelago project and its
+contributors, who are not involved in the BATTLETECH world.
+
+## About Archipelago
+
 Archipelago provides a generic framework for developing multiworld capability for game randomizers. In all cases,
 presently, Archipelago is also the randomizer itself.
 
