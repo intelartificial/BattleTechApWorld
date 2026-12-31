@@ -53,3 +53,19 @@ There are more weapons, pieces of equipment, 'Mechs and pilots than checks, so e
 * 4 random pilots, most likely from the starting crew of the base game
 * The first campaign mission, "Tutorial"
 * 1 random flashpoint with a difficulty of 5 or lower
+* 1,000,000 C-Bills
+
+## What else is different from a normal career?
+
+* **Travel:** you have to travel to the planet of a mission or flashpoint. Missions are listed in the Command Center.
+* **Flashpoints** never expire. If you fail or abandon one, you can start it again from its first mission.
+* **Stores** sell everything you have received, in unlimited quantity, and nothing else. This is the same on every planet.
+  There are no faction stores or black markets.
+* **Ammunition:** with Ammo Sanity, stores also sell it for every weapon you own. Without it, weapons you have not received
+  come with at least 2 tons of ammunition when you find them in salvage or loot boxes.
+* **Rewards:** contracts and flashpoints give C-Bills, reputation and salvage, but no reward items. Their checks replace
+  them.
+* **Pilots** you have received can always be hired again for their normal cost, even after they died. A pilot who died
+  starts again without experience.
+* **Argo upgrades** you buy only send a check. The upgrades you receive work at once and have no upkeep.
+* **No time limit:** the career has no score and does not end after a number of days.
